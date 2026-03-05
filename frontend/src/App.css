@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f1117;
+  color: #e0e0e0;
+}
+
+.app-header {
+  background: #1a1d2e;
+  padding: 1.5rem 2rem;
+  border-bottom: 2px solid #e50914;
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  color: #e50914;
+  letter-spacing: 1px;
+}
+
+.app-main {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.filter-input,
+.filter-select {
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #1a1d2e;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  flex: 1;
+  min-width: 160px;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+  outline: none;
+  border-color: #e50914;
+}
+
+/* Movie grid */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 2.5rem;
+}
+
+.movie-card {
+  background: #1a1d2e;
+  border-radius: 10px;
+  padding: 1.2rem;
+  border: 1px solid #2a2d3e;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  border-color: #e50914;
+}
+
+.movie-title {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.movie-meta {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.6rem;
+}
+
+.movie-rating {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #f5c518;
+}
+
+.star {
+  margin-right: 2px;
+}
+
+/* Status messages */
+.status {
+  text-align: center;
+  padding: 1rem;
+  color: #888;
+}
+
+.status.error {
+  color: #e50914;
+}
+
+.status.success {
+  color: #4caf50;
+}
+
+/* Add form */
+.add-form-section {
+  background: #1a1d2e;
+  border-radius: 10px;
+  padding: 1.5rem;
+  border: 1px solid #2a2d3e;
+  margin-top: 1rem;
+}
+
+.add-form-section h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.add-form input {
+  flex: 1;
+  min-width: 140px;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #0f1117;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+}
+
+.add-form input:focus {
+  outline: none;
+  border-color: #e50914;
+}
+
+.add-form button {
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  border: none;
+  background: #e50914;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-form button:hover {
+  background: #b0070f;
+}
